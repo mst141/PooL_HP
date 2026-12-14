@@ -115,3 +115,23 @@ body{font-size:17px}
   .contact-panel .contact-lead{font-size:18px}
   .contact-examples li{font-size:14px;min-height:38px}
 }
+
+/* Two clear paths from the main Service section to the dedicated pages. */
+.service-overview{display:grid;gap:18px}
+.service-overview-card{display:grid;grid-template-columns:68px minmax(0,1fr);gap:22px;padding:28px;background:linear-gradient(125deg,#fff 0%,#effafe 100%);border:1px solid #cfe6ee;border-radius:12px;box-shadow:0 8px 24px #277f9e12}
+.service-overview-education{background:linear-gradient(125deg,#fff 0%,#edf7f4 100%);border-color:#cde4df}
+.service-overview-icon{width:68px;height:68px;display:grid;place-items:center;border-radius:50%;background:#dff3f9;color:var(--ink)}
+.service-overview-education .service-overview-icon{background:#e0f2ec;color:#236c61}
+.service-overview-icon svg{width:42px;height:42px}
+.service-overview-label{font:700 12px/1.4 'DM Sans',sans-serif;letter-spacing:.17em;color:var(--teal);margin:0 0 5px}
+.service-overview-copy h3{font-family:var(--serif);font-size:24px;line-height:1.45;color:var(--ink);margin:0 0 9px}
+.service-overview-copy>p:not(.service-overview-label){font-size:15px;line-height:1.8;margin:0 0 15px}
+.service-overview-copy ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:0 0 18px}
+.service-overview-copy li{display:flex;align-items:center;justify-content:center;text-align:center;background:#e8f6fa;border-radius:5px;color:var(--ink);font-size:14px;font-weight:600;line-height:1.5;min-height:49px;padding:7px}
+.service-overview-education .service-overview-copy li{background:#e8f4ef}
+.service-overview-copy .button{min-height:45px}
+@media(max-width:900px){.service-overview-copy ul{grid-template-columns:1fr}.service-overview-copy li{justify-content:flex-start;text-align:left;min-height:38px;padding:7px 12px}}
+@media(max-width:650px){.service-overview-card{grid-template-columns:1fr;gap:14px;padding:22px}.service-overview-icon{width:58px;height:58px}.service-overview-icon svg{width:34px;height:34px}.service-overview-copy h3{font-size:22px}.service-overview-copy>p:not(.service-overview-label){font-size:16px}.service-overview-copy .button{width:100%}}
+.service-overview-copy .mobile-service-dot{display:none}
+.contact-examples li{font-weight:700}
+@media(max-width:900px){.service-overview-copy .desktop-service-break{display:none}.service-overview-copy .mobile-service-dot{display:inline}}

@@ -1,0 +1,245 @@
+/* Dedicated service pages share the main site's water palette and typography. */
+.lp-page{--lp-accent:#277f9e;--lp-dark:#174b66;--lp-soft:#e3f4f9;--lp-line:#c9e2ea}
+.lp-page.education-page{--lp-accent:#287d70;--lp-dark:#1d625c;--lp-soft:#e6f4ef;--lp-line:#cce4db}
+.lp-page .site-nav{gap:23px}
+.lp-page .site-nav a{white-space:nowrap}
+.lp-page .site-shell{background:#f9fcfd}
+.lp-page .site-footer{margin-top:0}
+.lp-hero{position:relative;isolation:isolate;overflow:hidden;padding:78px 6% 70px;background:linear-gradient(135deg,#edf9fc 0%,#d8f0f7 100%)}
+.education-page .lp-hero{background:linear-gradient(135deg,#f0faf7 0%,#dcefe9 100%)}
+.lp-hero::after{content:"";position:absolute;z-index:-1;width:480px;height:480px;right:-120px;top:-180px;border-radius:50%;background:radial-gradient(circle at 30% 35%,#ffffffd0,#8fd1e38a 68%,#8fd1e300)}
+.education-page .lp-hero::after{background:radial-gradient(circle at 30% 35%,#ffffffd0,#a4d6c58a 68%,#a4d6c500)}
+.lp-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);align-items:center;gap:20px}
+.lp-eyebrow,.lp-kicker{font:700 13px/1.5 'DM Sans',var(--sans);letter-spacing:.18em;color:var(--lp-accent)}
+.lp-eyebrow{margin:0 0 16px}
+.lp-hero h1{font-family:var(--serif);font-size:clamp(36px,4.2vw,45px);line-height:1.48;letter-spacing:.02em;color:var(--ink);margin:0 0 22px}
+.lp-hero-lead{font-size:18px;line-height:1.9;color:#315b70;margin:0}
+.lp-hero-actions{margin-top:30px}
+.lp-page .button-primary,.lp-page .button-light{background:var(--lp-dark);border-color:var(--lp-dark)}
+.lp-page .button-primary:hover,.lp-page .button-light:hover{background:var(--lp-accent)}
+.lp-hero-meta{font-size:13px;color:var(--muted);margin:11px 0 0}
+.lp-hero-visual{min-height:285px;position:relative;display:grid;place-items:center}
+.lp-orbit{position:absolute;border-radius:50%;border:1px solid #ffffffb8;background:radial-gradient(circle at 35% 30%,#ffffffae,#82c9db77);box-shadow:inset 0 0 30px #ffffff8a}
+.lp-orbit-one{width:270px;height:270px;right:10px;top:0}
+.lp-orbit-two{width:195px;height:195px;left:2px;bottom:0;background:radial-gradient(circle at 35% 30%,#ffffffa8,#8bc3d277)}
+.education-page .lp-orbit{background:radial-gradient(circle at 35% 30%,#ffffffae,#91cdb877)}
+.lp-visual-card{position:relative;width:min(100%,265px);padding:27px 26px;background:#ffffffdb;border:1px solid #ffffffd9;border-radius:14px;box-shadow:0 18px 34px #397e9820;transform:rotate(-5deg)}
+.lp-visual-card span{display:block;height:10px;border-radius:10px;background:#a8cfdc;margin:0 0 13px}
+.lp-visual-card span:nth-child(2){width:77%}.lp-visual-card span:nth-child(3){width:88%}.lp-visual-card span:nth-child(4){width:58%;margin-bottom:0}
+.lp-visual-badge{position:absolute;right:0;bottom:10px;display:grid;place-items:center;width:116px;height:116px;border-radius:50%;background:#4f9db5d9;color:#fff;font:700 14px/1.5 var(--sans);text-align:center;letter-spacing:.05em;box-shadow:0 10px 20px #216b8730}
+.education-page .lp-visual-badge{background:#388e7cd9}
+.lp-section{padding:72px 6%;border-bottom:1px solid var(--line);background:#fff;scroll-margin-top:95px}
+.lp-section:nth-of-type(even){background:#f4fafb}
+.education-page .lp-section:nth-of-type(even){background:#f5faf8}
+.lp-section-inner{max-width:880px;margin:auto}
+.lp-kicker{margin:0 0 9px}
+.lp-section h2{font-family:var(--serif);font-size:clamp(27px,3vw,35px);line-height:1.5;color:var(--ink);margin:0 0 28px}
+.lp-section-intro{font-size:16px;color:var(--muted);line-height:1.8;margin:-10px 0 25px}
+.lp-problem-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lp-problem-list li{position:relative;padding:17px 18px 17px 46px;border:1px solid var(--lp-line);border-radius:8px;background:#fff;font-size:16px;line-height:1.7}
+.lp-problem-list li::before{content:"✓";position:absolute;left:17px;top:17px;color:var(--lp-accent);font-weight:700}
+.lp-grid-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lp-step,.lp-goal-card,.lp-service-card,.lp-stat-card,.lp-price-card,.lp-faq details{border:1px solid var(--lp-line);border-radius:9px;background:#fff}
+.lp-step{padding:21px;min-height:122px}
+.lp-step small{display:block;font:700 13px/1.5 'DM Sans',var(--sans);letter-spacing:.15em;color:var(--lp-accent);margin-bottom:9px}
+.lp-step strong{display:block;font-family:var(--serif);font-size:20px;color:var(--ink)}
+.lp-goal-card{padding:22px}
+.lp-goal-card h3,.lp-service-card h3{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--ink);margin:0 0 10px}
+.lp-goal-card p,.lp-service-card p{font-size:15px;line-height:1.75;margin:0}
+.lp-goal-card strong{display:block;margin-top:13px;color:var(--lp-accent);font-size:16px}
+.lp-service-list,.lp-price-list{display:grid;gap:12px}
+.lp-service-card{padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px}
+.lp-service-card h3{margin-bottom:6px}
+.lp-service-card .lp-price{font-family:'DM Sans',var(--sans);font-size:20px;font-weight:700;color:var(--lp-accent);white-space:nowrap}
+.lp-note{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:center}
+.lp-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lp-stat-card{padding:23px 20px;min-height:130px}
+.lp-stat-card strong{display:block;color:var(--lp-accent);font:700 30px/1.25 Arial,Helvetica,sans-serif;margin-bottom:9px}
+.lp-stat-card strong.text{font-family:var(--serif);font-size:20px}
+.lp-stat-card span{font-size:15px;line-height:1.7}
+.lp-price-card{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 25px}
+.lp-price-card h3{font-family:var(--serif);font-size:20px;color:var(--ink);margin:0 0 4px}
+.lp-price-card p{font-size:15px;margin:0}
+.lp-price-card strong{font:700 20px/1.4 'DM Sans',var(--sans);color:var(--lp-accent);white-space:nowrap}
+.lp-profile{display:grid;grid-template-columns:170px 1fr;gap:28px;align-items:center;border:1px solid var(--lp-line);border-radius:10px;background:#fff;padding:22px}
+.lp-profile img{width:170px;height:185px;object-fit:cover;border-radius:6px}
+.lp-profile h3{font-family:var(--serif);font-size:23px;margin:0 0 6px;color:var(--ink)}
+.lp-profile p{font-size:15px;line-height:1.8;margin:0}
+.lp-profile .lp-role{font-weight:700;color:var(--lp-accent);margin-bottom:10px}
+.lp-flow{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:0 0 25px;padding:0;list-style:none}
+.lp-flow li{padding:11px 15px;border-radius:6px;background:var(--lp-soft);color:var(--ink);font-size:15px;font-weight:600}
+.lp-flow li+li::before{content:"→";margin-right:16px;color:var(--lp-accent)}
+.lp-faq{display:grid;gap:9px}
+.lp-faq details{padding:14px 18px}
+.lp-faq summary{cursor:pointer;font-size:16px;font-weight:700;color:var(--ink)}
+.lp-faq details p{font-size:15px;line-height:1.75;margin:8px 0 0}
+.lp-final{padding:65px 6%;text-align:center;background:var(--lp-soft)}
+.lp-final h2{font-family:var(--serif);font-size:clamp(25px,3vw,34px);line-height:1.6;color:var(--ink);margin:0 0 21px}
+.lp-final .button{min-width:290px}
+.lp-final p{font-size:13px;color:var(--muted);margin:12px 0 0}
+@media(max-width:900px){.lp-page .site-nav{gap:15px}.lp-hero-grid{grid-template-columns:1fr 240px;gap:20px}.lp-hero h1{font-size:38px}.lp-hero-visual{min-height:240px}.lp-orbit-one{width:220px;height:220px}.lp-orbit-two{width:150px;height:150px}.lp-visual-card{width:200px;padding:22px}.lp-visual-badge{width:92px;height:92px;font-size:12px}.lp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.lp-page .site-nav{gap:0}.lp-hero{padding:60px 6% 52px}.lp-hero-grid{grid-template-columns:1fr}.lp-hero h1{font-size:clamp(26px,7.1vw,36px);letter-spacing:0}.lp-hero-lead{font-size:16px}.lp-hero-visual{min-height:205px;max-width:300px;width:100%;margin:6px auto 0}.lp-orbit-one{right:20px;top:0}.lp-orbit-two{left:15px}.lp-hero-actions .button{width:100%}.lp-section{padding:53px 6%;scroll-margin-top:78px}.lp-problem-list,.lp-grid-three,.lp-stats{grid-template-columns:1fr}.lp-step{min-height:0}.lp-service-card{grid-template-columns:1fr;gap:10px;padding:21px}.lp-service-card .lp-price{font-size:18px}.lp-price-card{align-items:flex-start}.lp-price-card strong{font-size:17px}.lp-profile{grid-template-columns:1fr;gap:16px}.lp-profile img{margin:auto}.lp-flow{display:grid;gap:6px}.lp-flow li+li::before{margin-right:12px}.lp-final{padding:52px 6%}.lp-final .button{min-width:0;width:100%}}
+@media(max-width:380px){.lp-price-card{display:block}.lp-price-card strong{display:block;margin-top:8px}}
+@media(prefers-reduced-motion:no-preference){.lp-motion-ready .lp-reveal{opacity:0;transform:translateY(38px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}.lp-motion-ready .lp-reveal.is-visible{opacity:1;transform:none}}
+
+/* Problem illustrations: a white line pictogram sits below each concern. */
+.pr-page .lp-problem-list li{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:205px;padding:19px;gap:14px}
+.pr-page .lp-problem-list li::before{display:none}
+.pr-page .lp-problem-list p{font-size:16px;font-weight:600;line-height:1.65;margin:0}
+.lp-problem-visual{display:grid;place-items:center;width:100%;max-width:150px;height:96px;border-radius:55px;background:linear-gradient(135deg,#4f9cba,#216580);color:white;box-shadow:0 8px 18px #277f9e25}
+.lp-problem-visual svg{width:62px;height:62px}
+
+/* Fuller, centered approach cards and compact service cards. */
+.lp-step{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:200px;padding:20px}
+.lp-step small{margin:0}
+.lp-step strong{line-height:1.45}
+.lp-step p{font-size:14px;line-height:1.65;margin:0}
+.lp-service-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.lp-service-card{display:flex;flex-direction:column;align-items:flex-start;gap:0;min-height:250px;padding:22px}
+.lp-service-index{font:700 13px/1.4 'DM Sans',var(--sans);letter-spacing:.1em;color:var(--lp-accent);margin-bottom:11px}
+.lp-service-card h3{font-size:19px;min-height:55px;margin-bottom:8px}
+.lp-service-card p{font-size:14px;line-height:1.7}
+.lp-service-card .lp-service-detail{border-top:1px solid var(--lp-line);padding-top:12px;margin-top:12px;color:var(--muted)}
+
+/* Evidence cards carry context below each headline figure. */
+.lp-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lp-stat-card{min-height:210px;padding:23px 21px}
+.lp-stat-card strong.text{font-size:19px;line-height:1.5;min-height:46px}
+.lp-stat-card span{display:block;font-weight:700;color:var(--ink)}
+.lp-stat-card p{font-size:14px;line-height:1.65;border-top:1px solid var(--lp-line);padding-top:11px;margin:12px 0 0;color:var(--muted)}
+.lp-pricing-intro{font-size:16px;line-height:1.9;color:#315b70;background:var(--lp-soft);border-left:3px solid var(--lp-accent);padding:14px 18px;margin:-8px 0 23px}
+.lp-price-card p{line-height:1.8}
+
+/* Four-step flow follows the arrow, icon and description rhythm of the reference. */
+.lp-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:stretch;margin-bottom:32px}
+.lp-flow li{display:flex;flex-direction:column;align-items:stretch;min-width:0;background:transparent;color:var(--ink);padding:0;text-align:center}
+.lp-flow li+li::before{content:none}
+.lp-flow-arrow{clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%);background:var(--lp-accent);color:#fff;padding:8px 18px 8px 8px;font:700 14px/1.5 'DM Sans',var(--sans);letter-spacing:.04em}
+.lp-flow h3{display:grid;place-items:center;min-height:66px;font-size:16px;line-height:1.45;margin:11px 4px 7px;color:var(--ink)}
+.lp-flow-icon{height:67px;display:grid;place-items:center;color:var(--lp-accent)}
+.lp-flow-icon svg{width:52px;height:52px}
+.lp-flow li>p{display:grid;place-items:center;min-height:94px;padding:12px 10px;background:#edf3f5;border-radius:5px;font-size:13px;line-height:1.6;margin:6px 0 0}
+.education-page .lp-flow li>p{background:#edf5f1}
+
+/* Education uses an ascending learning path rather than the PR document motif. */
+.lp-learning-visual{min-height:300px}
+.lp-learning-path{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:4px;width:100%;height:245px}
+.lp-learning-path::before{content:"";position:absolute;left:8%;right:7%;bottom:32px;height:4px;background:#82c8b6;border-radius:4px;transform:rotate(-22deg);transform-origin:left center;opacity:.8}
+.lp-learning-step{z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:94px;padding:9px 5px;border:1px solid #ffffffd9;border-radius:14px;background:#ffffffdf;box-shadow:0 10px 22px #34847222;text-align:center;color:var(--lp-dark)}
+.lp-learning-step:nth-child(1){margin-bottom:10px}.lp-learning-step:nth-child(2){margin-bottom:66px}.lp-learning-step:nth-child(3){margin-bottom:122px}
+.lp-learning-step span{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--lp-accent);color:#fff;font:700 12px/1 'DM Sans',var(--sans)}
+.lp-learning-step strong{font-family:var(--serif);font-size:14px;line-height:1.35;white-space:nowrap}
+.lp-mobile-only{display:none}
+@media(max-width:900px){.lp-service-list,.lp-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.lp-service-card{min-height:295px;padding:17px}.lp-service-card h3{font-size:17px}.lp-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.lp-flow li>p{min-height:74px}}
+@media(max-width:650px){.pr-page .lp-problem-list li{min-height:180px}.lp-problem-visual{height:82px}.lp-problem-visual svg{width:55px;height:55px}.lp-mobile-only{display:inline}.lp-step{min-height:0;padding:22px}.lp-service-list,.lp-stats{grid-template-columns:1fr}.lp-service-card{min-height:0;padding:20px}.lp-service-card h3{min-height:0;font-size:19px}.lp-stat-card{min-height:0}.lp-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.lp-flow h3{font-size:14px;min-height:57px}.lp-flow li>p{font-size:12px;min-height:88px}.lp-flow-arrow{font-size:12px}.lp-learning-visual{min-height:240px}.lp-learning-path{height:205px;max-width:310px}.lp-learning-step{min-height:80px}.lp-learning-step:nth-child(1){margin-bottom:0}.lp-learning-step:nth-child(2){margin-bottom:45px}.lp-learning-step:nth-child(3){margin-bottom:90px}.lp-learning-path::before{bottom:25px}}
+
+/* Black pictograms follow the supplied editorial reference. */
+.pr-page .lp-problem-list li{border:0;background:#fff;min-height:245px;gap:9px}
+.pr-page .lp-problem-list p{color:#18232b;font-size:17px}
+.pr-page .lp-problem-visual{width:180px;max-width:100%;height:142px;background:none;color:#101719;box-shadow:none;border-radius:0}
+.pr-page .lp-problem-visual svg{width:164px;height:135px}
+
+/* The education first view uses three overlapping color layers. */
+.education-page .lp-learning-visual{min-height:270px}
+.education-page .lp-learning-path{display:block;position:relative;width:270px;max-width:100%;height:242px}
+.education-page .lp-learning-path::before{display:none}
+.education-page .lp-learning-step{position:absolute;display:flex;flex-direction:row;gap:8px;width:160px;height:101px;min-height:0;margin:0;padding:10px;border-radius:5px;border:1px solid #ffffffa8;box-shadow:0 12px 25px #256c7225}
+.education-page .lp-learning-step:nth-child(1){left:0;top:136px;z-index:1;background:#bde4e4;color:#195561}
+.education-page .lp-learning-step:nth-child(2){left:55px;top:72px;z-index:2;background:#3daeb7;color:#fff}
+.education-page .lp-learning-step:nth-child(3){left:110px;top:8px;z-index:3;background:#d6e9e9;color:#195561}
+.education-page .lp-learning-step span{display:inline;width:auto;height:auto;border-radius:0;background:none;color:inherit;font:700 22px/1.2 Georgia,serif}
+.education-page .lp-learning-step strong{font-family:var(--serif);font-size:16px;line-height:1.4}
+
+/* Cards lead to the matching education service, as in the supplied goal layout. */
+.education-page #goal{background:#f0f8f6}
+.lp-goal-grid{align-items:stretch}
+.lp-goal-choice{display:flex;flex-direction:column;align-items:center;text-align:center}
+.lp-goal-choice .lp-goal-card{width:100%;min-height:172px;text-align:left;padding:24px}
+.lp-goal-choice .lp-goal-card h3{min-height:70px}
+.lp-goal-outcome{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:13px}
+.lp-goal-outcome span{display:block;width:48px;height:42px;background:#41b8bf;clip-path:polygon(0 0,100% 0,50% 100%)}
+.lp-goal-outcome strong{font-size:17px;line-height:1.5;color:#277f76}
+
+/* Education evidence uses one title scale and matching text rows. */
+.education-page .lp-stat-card{display:grid;grid-template-rows:minmax(72px,auto) minmax(60px,auto) 1fr;align-content:stretch}
+.education-page .lp-stat-card strong,.education-page .lp-stat-card strong.text{display:flex;align-items:center;min-height:0;font:700 23px/1.35 var(--sans);color:var(--lp-accent);white-space:normal}
+.education-page .lp-stat-card span{align-self:start}
+.education-page .lp-stat-card p{align-self:start;margin:0}
+@media(max-width:650px){
+  .pr-page .lp-problem-list li{min-height:212px;padding:15px}
+  .pr-page .lp-problem-visual{height:126px}
+  .pr-page .lp-problem-visual svg{width:150px;height:122px}
+  .education-page .lp-learning-visual{min-height:250px}
+  .education-page .lp-learning-path{width:310px;height:228px}
+  .education-page .lp-learning-step{width:180px;height:96px}
+  .education-page .lp-learning-step:nth-child(1){left:0;top:124px}
+  .education-page .lp-learning-step:nth-child(2){left:65px;top:64px}
+  .education-page .lp-learning-step:nth-child(3){left:130px;top:4px}
+  .lp-goal-choice .lp-goal-card{min-height:0}
+  .lp-goal-choice .lp-goal-card h3{min-height:0}
+  .lp-goal-outcome{margin:10px 0 24px}
+  .education-page .lp-stat-card{grid-template-rows:auto auto auto;gap:8px}
+  .education-page .lp-stat-card p{margin-top:3px}
+}
+
+/* Service cards have room for the supplied illustration and text. */
+.lp-service-card{min-height:400px}
+.lp-service-card h3{min-height:60px}
+.lp-service-card>.lp-service-detail{margin-top:auto}
+.pr-page .lp-stat-card>strong{text-align:center}
+.education-page .lp-stat-card>strong,.education-page .lp-stat-card>strong.text{justify-content:center;text-align:center}
+
+/* Give the education progression and service labels more visual weight. */
+.education-page .lp-learning-visual{min-height:350px}
+.education-page .lp-hero-grid{grid-template-columns:minmax(0,1fr) 330px}
+.education-page .lp-learning-path{width:330px;height:332px}
+.education-page .lp-learning-step{width:205px;height:118px;gap:11px;border-radius:5px}
+.education-page .lp-learning-step:nth-child(1){left:0;top:210px}
+.education-page .lp-learning-step:nth-child(2){left:62px;top:105px}
+.education-page .lp-learning-step:nth-child(3){left:125px;top:0}
+.education-page .lp-learning-step span{font:700 25px/1.2 Arial,'Noto Sans JP',sans-serif}
+.education-page .lp-learning-step strong{font:700 21px/1.3 Arial,'Noto Sans JP',sans-serif}
+.education-page .lp-goal-outcome strong{font-size:21px;font-weight:700;line-height:1.45}
+
+@media(max-width:800px){
+  .education-page .lp-hero-grid{grid-template-columns:1fr}
+}
+
+@media(max-width:650px){
+  .lp-service-card{min-height:0}
+  .education-page .lp-learning-visual{min-height:315px}
+  .education-page .lp-learning-path{width:300px;height:300px}
+  .education-page .lp-learning-step{width:200px;height:112px}
+  .education-page .lp-learning-step:nth-child(1){left:0;top:180px}
+  .education-page .lp-learning-step:nth-child(2){left:48px;top:90px}
+  .education-page .lp-learning-step:nth-child(3){left:96px;top:0}
+  .education-page .lp-learning-step span{font-size:23px}
+  .education-page .lp-learning-step strong{font-size:19px}
+  .education-page .lp-goal-outcome strong{font-size:20px}
+}
+
+.pr-page .lp-service-card h3{min-height:40px;margin-bottom:0}
+
+/* A quiet water-color highlight marks the education service outcomes. */
+.education-page .lp-goal-outcome strong{display:inline-block;padding:7px 15px;border-radius:6px;background:#d8f2ea;color:#176b66;box-shadow:inset 0 -2px 0 #8fd5ca}
+.pr-page .lp-stat-card>span{text-align:center}
+
+/* Center real text and the original PR pictograms as separate elements. */
+.lp-problem-tiles{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:0;padding:0 0 54px;background:#fff}
+.lp-problem-tiles li{display:flex;flex-direction:column;align-items:center;min-width:0;padding:10px 8px;background:#fff;text-align:center}
+.lp-problem-tiles p{display:grid;place-items:center;min-height:50px;margin:0;color:#101719;font-size:17px;font-weight:700;line-height:1.4}
+.lp-problem-tile-art{display:grid;place-items:center;width:220px;max-width:100%;height:150px;margin-top:0;background:#fff}
+.lp-problem-tile-art svg{display:block;width:100%;height:100%}
+
+/* Use the six user-supplied, individual images on pure white cards. */
+.lp-service-card{background:#fff}
+.lp-service-art{display:flex;align-items:center;justify-content:center;flex:0 0 165px;width:100%;margin:0 0 12px;background:#fff}
+.lp-service-art img{display:block;width:150px;height:155px;max-width:100%;object-fit:contain;background:#fff}
+
+@media(max-width:650px){
+  .lp-problem-tiles{grid-template-columns:1fr;gap:12px;padding-bottom:32px}
+  .lp-problem-tiles li{padding:8px 6px}
+  .lp-problem-tiles p{min-height:0;max-width:100%;font-size:17px}
+  .lp-problem-tile-art{width:210px;height:145px;margin-top:6px}
+  .lp-service-art{flex-basis:165px}
+}
